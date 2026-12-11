@@ -192,4 +192,6 @@ PostcardRack(source: source, options: options, reading: nil, onExit: { dismiss()
 
 示例里的画、录音和地图数据本来就在公有领域，不受上面这几条限制，来历见 [ASSETS.md](ASSETS.md)。
 
+## 参考
+
 会转的明信片架这个形式，参考过 Motionary 的 [Postcard Rack](https://motionary.dev/animations/postcard-rack)，没有使用它的代码和图。

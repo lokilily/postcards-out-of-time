@@ -189,4 +189,6 @@ If you took no code and only borrowed the look or the idea, please mention it to
 
 The paintings, recordings and map data in the demo were already in the public domain and are not bound by these terms. See [ASSETS.md](ASSETS.md).
 
+## Reference
+
 The form of a postcard rack that turns owes something to [Postcard Rack](https://motionary.dev/animations/postcard-rack) by Motionary. None of its code or images are used here.
